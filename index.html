@@ -1,0 +1,1678 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Strategic guide for selecting JAKIM Halal-certified personal care manufacturers in Malaysia">
+    <title>Halal Manufacturing Partner Selection | Strategic Guide</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        :root {
+            /* Pastel Accents - Use Sparingly */
+            --pastel-blue: #A8D8EA;
+            --pastel-purple: #C5B4E3;
+            --pastel-pink: #FFB3BA;
+            --pastel-green: #C1E1C1;
+            --pastel-yellow: #FFE5A3;
+            --pastel-coral: #FFCBA4;
+            --pastel-teal: #9ED9CC;
+            
+            /* Core Colors */
+            --white: #FFFFFF;
+            --text-dark: #333333;
+            --text-medium: #666666;
+            --text-light: #999999;
+            --border-gray: #E5E7EB;
+            --bg-subtle: #FAFAFA;
+            
+            /* Shadows */
+            --shadow-soft: 0 2px 10px rgba(0, 0, 0, 0.05);
+            --shadow-medium: 0 4px 15px rgba(0, 0, 0, 0.08);
+            --shadow-hover: 0 6px 20px rgba(0, 0, 0, 0.12);
+            
+            /* Fonts */
+            --font-primary: 'Inter', sans-serif;
+            --font-display: 'Playfair Display', serif;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: var(--font-primary);
+            background: var(--white);
+            color: var(--text-dark);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+        
+        /* Subtle Background Pattern */
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                radial-gradient(circle at 20% 80%, var(--pastel-blue) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, var(--pastel-purple) 0%, transparent 50%),
+                radial-gradient(circle at 40% 40%, var(--pastel-yellow) 0%, transparent 50%);
+            opacity: 0.15;
+            z-index: -1;
+            pointer-events: none;
+        }
+        
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: var(--white);
+            border-bottom: 1px solid var(--border-gray);
+            box-shadow: var(--shadow-soft);
+            z-index: 1000;
+            padding: 1rem 0;
+            transition: all 0.3s ease;
+        }
+        
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+        
+        .nav-logo {
+            font-family: var(--font-display);
+            font-size: 1.5rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--pastel-blue), var(--pastel-purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 0.5rem;
+            list-style: none;
+            flex-wrap: wrap;
+        }
+        
+        .nav-links a {
+            color: var(--text-medium);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            transition: all 0.3s ease;
+        }
+        
+        .nav-links a:hover {
+            background: var(--pastel-blue);
+            color: var(--text-dark);
+        }
+        
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--pastel-blue) 0%, var(--pastel-purple) 50%, var(--pastel-pink) 100%);
+            padding: 6rem 0 4rem;
+            text-align: center;
+            margin-top: 60px;
+        }
+        
+        .hero h1 {
+            font-family: var(--font-display);
+            font-size: clamp(2rem, 5vw, 3rem);
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            color: var(--text-medium);
+            margin-bottom: 2.5rem;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin: 2.5rem 0;
+        }
+        
+        .stat-card {
+            background: var(--white);
+            padding: 1.8rem 1.2rem;
+            border-radius: 12px;
+            box-shadow: var(--shadow-medium);
+            border-top: 3px solid var(--pastel-blue);
+            transition: all 0.3s ease;
+        }
+        
+        .stat-card:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-hover);
+        }
+        
+        .stat-card:nth-child(2) { border-top-color: var(--pastel-purple); }
+        .stat-card:nth-child(3) { border-top-color: var(--pastel-green); }
+        .stat-card:nth-child(4) { border-top-color: var(--pastel-coral); }
+        
+        .stat-number {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 0.3rem;
+        }
+        
+        .stat-label {
+            font-size: 0.85rem;
+            color: var(--text-medium);
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--pastel-coral), var(--pastel-yellow));
+            color: var(--text-dark);
+            padding: 1rem 2.5rem;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            box-shadow: var(--shadow-medium);
+            margin-top: 1rem;
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-hover);
+        }
+        
+        /* Section Styles */
+        section {
+            padding: 4rem 0;
+            background: var(--white);
+        }
+        
+        section:nth-child(even) {
+            background: var(--bg-subtle);
+        }
+        
+        .section-title {
+            font-family: var(--font-display);
+            font-size: 2.2rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--pastel-blue), var(--pastel-purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 0.8rem;
+            text-align: center;
+        }
+        
+        .section-subtitle {
+            font-size: 1.1rem;
+            color: var(--text-medium);
+            text-align: center;
+            margin-bottom: 3rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        /* Content Cards */
+        .content-card {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 10px;
+            margin-bottom: 1.5rem;
+            box-shadow: var(--shadow-soft);
+            border: 1px solid var(--border-gray);
+            transition: all 0.3s ease;
+        }
+        
+        .content-card:hover {
+            box-shadow: var(--shadow-medium);
+            transform: translateY(-2px);
+        }
+        
+        .content-card h3 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--text-dark);
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--pastel-blue);
+        }
+        
+        .content-card p {
+            color: var(--text-dark);
+            line-height: 1.8;
+            margin-bottom: 1rem;
+        }
+        
+        /* Highlight Box */
+        .highlight-box {
+            background: linear-gradient(135deg, var(--pastel-yellow), var(--pastel-coral));
+            padding: 1.5rem;
+            border-radius: 10px;
+            margin: 1.5rem 0;
+            border-left: 4px solid var(--pastel-coral);
+        }
+        
+        .highlight-box h4 {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: var(--text-dark);
+            margin-bottom: 0.8rem;
+        }
+        
+        /* Lists */
+        .styled-list {
+            list-style: none;
+            margin: 1.2rem 0;
+        }
+        
+        .styled-list li {
+            padding: 0.8rem 0 0.8rem 2rem;
+            position: relative;
+            line-height: 1.7;
+            border-bottom: 1px solid var(--border-gray);
+        }
+        
+        .styled-list li:last-child {
+            border-bottom: none;
+        }
+        
+        .styled-list li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            width: 20px;
+            height: 20px;
+            background: var(--pastel-green);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-dark);
+            font-weight: 600;
+            font-size: 0.8rem;
+        }
+        
+        .warning-list li:before {
+            content: "⚠";
+            background: var(--pastel-pink);
+        }
+        
+        /* Comparison Table */
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 2rem 0;
+            background: var(--white);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow-medium);
+        }
+        
+        .comparison-table thead {
+            background: linear-gradient(135deg, var(--pastel-blue), var(--pastel-teal));
+        }
+        
+        .comparison-table th {
+            padding: 1.2rem;
+            text-align: left;
+            color: var(--text-dark);
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+        
+        .comparison-table td {
+            padding: 1rem;
+            border-bottom: 1px solid var(--border-gray);
+            color: var(--text-dark);
+        }
+        
+        .comparison-table tbody tr:hover {
+            background: var(--bg-subtle);
+        }
+        
+        /* Phase Cards */
+        .phases-grid {
+            display: grid;
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        
+        .phase-card {
+            background: var(--white);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow-medium);
+            border: 1px solid var(--border-gray);
+            transition: all 0.3s ease;
+        }
+        
+        .phase-card:hover {
+            box-shadow: var(--shadow-hover);
+            transform: translateY(-2px);
+        }
+        
+        .phase-header {
+            padding: 1.5rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: all 0.3s ease;
+        }
+        
+        .phase-card:nth-child(1) .phase-header { background: var(--pastel-blue); }
+        .phase-card:nth-child(2) .phase-header { background: var(--pastel-purple); }
+        .phase-card:nth-child(3) .phase-header { background: var(--pastel-teal); }
+        
+        .phase-title {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+        
+        .phase-toggle {
+            font-size: 1.5rem;
+            color: var(--text-dark);
+            font-weight: 300;
+            transition: transform 0.3s ease;
+        }
+        
+        .phase-content {
+            padding: 2rem;
+            display: none;
+            background: var(--white);
+        }
+        
+        .phase-content.active {
+            display: block;
+            animation: fadeIn 0.3s ease;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        /* Resource Grid */
+        .resource-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+        
+        .resource-card {
+            background: var(--white);
+            padding: 1.5rem;
+            border-radius: 10px;
+            box-shadow: var(--shadow-soft);
+            border: 1px solid var(--border-gray);
+            border-top: 3px solid var(--pastel-blue);
+            transition: all 0.3s ease;
+        }
+        
+        .resource-card:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-medium);
+        }
+        
+        .resource-card:nth-child(2) { border-top-color: var(--pastel-purple); }
+        .resource-card:nth-child(3) { border-top-color: var(--pastel-green); }
+        .resource-card:nth-child(4) { border-top-color: var(--pastel-coral); }
+        
+        .resource-card h4 {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--text-dark);
+            margin-bottom: 0.8rem;
+        }
+        
+        /* Checklist Table */
+        .checklist-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 2rem 0;
+            background: var(--white);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow-medium);
+        }
+        
+        .checklist-table thead {
+            background: linear-gradient(135deg, var(--pastel-green), var(--pastel-teal));
+        }
+        
+        .checklist-table th {
+            padding: 1rem;
+            text-align: left;
+            color: var(--text-dark);
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+        
+        .checklist-table td {
+            padding: 0.9rem;
+            border-bottom: 1px solid var(--border-gray);
+            color: var(--text-dark);
+            font-size: 0.95rem;
+        }
+        
+        .checklist-table tbody tr:hover {
+            background: var(--bg-subtle);
+        }
+        
+        /* Audit Pillar Cards */
+        .pillar-card {
+            background: var(--white);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow-medium);
+            border: 1px solid var(--border-gray);
+            margin-bottom: 1.5rem;
+            transition: all 0.3s ease;
+        }
+        
+        .pillar-card:hover {
+            box-shadow: var(--shadow-hover);
+        }
+        
+        .pillar-header {
+            padding: 1.5rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: all 0.3s ease;
+        }
+        
+        .pillar-card:nth-child(1) .pillar-header { background: var(--pastel-blue); }
+        .pillar-card:nth-child(2) .pillar-header { background: var(--pastel-purple); }
+        .pillar-card:nth-child(3) .pillar-header { background: var(--pastel-green); }
+        .pillar-card:nth-child(4) .pillar-header { background: var(--pastel-coral); }
+        
+        .pillar-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+        
+        .pillar-weight {
+            font-size: 0.9rem;
+            color: var(--text-medium);
+            font-weight: 500;
+        }
+        
+        /* Challenge Cards */
+        .challenge-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+        
+        .challenge-card {
+            background: var(--white);
+            padding: 1.5rem;
+            border-radius: 10px;
+            box-shadow: var(--shadow-soft);
+            border: 1px solid var(--border-gray);
+            border-left: 4px solid var(--pastel-green);
+            transition: all 0.3s ease;
+        }
+        
+        .challenge-card:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-medium);
+        }
+        
+        .challenge-card h4 {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--text-dark);
+            margin-bottom: 0.8rem;
+        }
+        
+        /* Scorecard Table */
+        .scorecard-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 2rem 0;
+            background: var(--white);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow-medium);
+        }
+        
+        .scorecard-table thead {
+            background: linear-gradient(135deg, var(--pastel-blue), var(--pastel-purple));
+        }
+        
+        .scorecard-table th {
+            padding: 1rem;
+            text-align: left;
+            color: var(--text-dark);
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+        
+        .scorecard-table td {
+            padding: 0.9rem;
+            border-bottom: 1px solid var(--border-gray);
+            color: var(--text-dark);
+        }
+        
+        .scorecard-table .weight-col {
+            font-weight: 600;
+            color: var(--text-medium);
+        }
+        
+        .scorecard-table tbody tr:hover {
+            background: var(--bg-subtle);
+        }
+        
+        .scorecard-table .total-row {
+            background: var(--pastel-yellow);
+            font-weight: 700;
+        }
+        
+        /* Action Grid */
+        .action-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+        
+        .action-card {
+            background: var(--white);
+            padding: 1.5rem;
+            border-radius: 10px;
+            box-shadow: var(--shadow-soft);
+            border: 1px solid var(--border-gray);
+            border-top: 3px solid var(--pastel-green);
+            transition: all 0.3s ease;
+        }
+        
+        .action-card:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-medium);
+        }
+        
+        .action-card:nth-child(2) { border-top-color: var(--pastel-blue); }
+        .action-card:nth-child(3) { border-top-color: var(--pastel-purple); }
+        .action-card:nth-child(4) { border-top-color: var(--pastel-coral); }
+        
+        .action-card h4 {
+            font-size: 1.15rem;
+            font-weight: 600;
+            color: var(--text-dark);
+            margin-bottom: 1rem;
+        }
+        
+        .action-card ol {
+            padding-left: 1.2rem;
+        }
+        
+        .action-card li {
+            margin: 0.6rem 0;
+            line-height: 1.6;
+            color: var(--text-dark);
+        }
+        
+        /* Timeline Note */
+        .timeline-note {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: var(--shadow-medium);
+            border-left: 4px solid var(--pastel-blue);
+            margin: 2rem 0;
+        }
+        
+        .timeline-note h4 {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: var(--text-dark);
+            margin-bottom: 1rem;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            
+            .hero p {
+                font-size: 1rem;
+            }
+            
+            .section-title {
+                font-size: 1.8rem;
+            }
+            
+            .nav-links {
+                justify-content: center;
+                width: 100%;
+            }
+            
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .comparison-table,
+            .checklist-table,
+            .scorecard-table {
+                font-size: 0.85rem;
+            }
+            
+            .comparison-table th,
+            .comparison-table td,
+            .checklist-table th,
+            .checklist-table td,
+            .scorecard-table th,
+            .scorecard-table td {
+                padding: 0.7rem 0.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">Halal Partner Selection</div>
+            <ul class="nav-links">
+                <li><a href="#why-strategic">Why Strategic</a></li>
+                <li><a href="#oem-odm">OEM vs ODM</a></li>
+                <li><a href="#process">3-Phase Process</a></li>
+                <li><a href="#audit">Audit Pillars</a></li>
+                <li><a href="#scorecard">Scorecard</a></li>
+                <li><a href="#next-steps">Next Steps</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Choosing Your Halal Manufacturing Partner in Malaysia</h1>
+            <p>A Strategic Framework for Personal Care Brands Entering the Muslim Consumer Market</p>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">3-Phase</div>
+                    <div class="stat-label">Selection Process</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">OEM vs ODM</div>
+                    <div class="stat-label">Decision Framework</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">4 Pillars</div>
+                    <div class="stat-label">Audit Framework</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">2-4 Months</div>
+                    <div class="stat-label">Selection Timeline</div>
+                </div>
+            </div>
+            
+            <a href="https://docs.google.com/document/d/1wfc1TXlrWHxl_1Zs3HbCNh0T28aGnL-XnHzetVt2smU/edit?usp=sharing" target="_blank" rel="noopener noreferrer" class="cta-button">📄 View Complete Selection Guide</a>
+        </div>
+    </section>
+
+    <!-- Section 1: Why Strategic -->
+    <section id="why-strategic">
+        <div class="container">
+            <h2 class="section-title">Why Manufacturer Selection is Strategic</h2>
+            <p class="section-subtitle">This decision is foundational to your brand's credibility and market success</p>
+            
+            <div class="content-card">
+                <h3>Your Partner's Compliance = Your Brand's Reputation</h3>
+                <p>For Malay Muslim consumers in Malaysia, Halal is not merely a product attribute—it's a holistic value system encompassing purity (tayyib), safety, and ethical production. This principle is the bedrock upon which market leaders have built their empires.</p>
+                <p>Homegrown brands like <strong>Safi, SimplySiti</strong> (founded by Dato' Sri Siti Nurhaliza), and <strong>Nurraysa</strong> achieved significant success by embedding Halal integrity into their core value proposition. For their target consumers, a product's Halal status is a primary determinant of trust and loyalty.</p>
+            </div>
+            
+            <div class="content-card">
+                <h3>JAKIM: The Gold Standard</h3>
+                <p>This trust is officially arbitrated by the Department of Islamic Development Malaysia (JAKIM). JAKIM's Halal certification is the undisputed gold standard in Malaysia and recognized internationally, serving as powerful assurance of compliance with stringent Islamic principles.</p>
+                <p><strong>Critical Reality:</strong> Any lapse in your manufacturer's compliance—such as cross-contamination or failed certification renewal—will NOT be perceived as merely a supplier issue. It will be seen as a fundamental failure of YOUR brand to uphold its values. In an era of social media, such failures can inflict irreparable damage on brand reputation.</p>
+            </div>
+            
+            <div class="highlight-box">
+                <h4>🎯 The Strategic Insight</h4>
+                <p>The choice of a JAKIM Halal-certified manufacturer is an extension of your brand's promise to the consumer. This guide provides a rigorous, multi-phased methodology for selecting a partner that is not just compliant on paper, but a true custodian of Halal integrity—protecting and enhancing your brand's most valuable asset: consumer trust.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: OEM vs ODM -->
+    <section id="oem-odm">
+        <div class="container">
+            <h2 class="section-title">The Critical First Decision: OEM vs ODM</h2>
+            <p class="section-subtitle">This strategic choice must be made BEFORE starting your manufacturer search</p>
+            
+            <div class="content-card">
+                <h3>Understanding Your Options</h3>
+                <p><strong>OEM (Original Equipment Manufacturer):</strong> You provide the unique, proprietary formula and technical specifications. You own the intellectual property. The manufacturer produces according to your design.</p>
+                <p><strong>ODM (Original Design Manufacturer):</strong> You select from the manufacturer's existing catalog of pre-developed formulations. The manufacturer owns the formula IP. You customize minor aspects (fragrance, color, packaging) and apply your brand name.</p>
+            </div>
+            
+            <table class="comparison-table">
+                <thead>
+                    <tr>
+                        <th>Strategic Dimension</th>
+                        <th>OEM (Original Equipment)</th>
+                        <th>ODM (Original Design)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>IP Ownership</strong></td>
+                        <td>Client owns formulation IP - long-term brand equity & defensibility</td>
+                        <td>Manufacturer owns formulation - HIGH risk of commoditization</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Product Differentiation</strong></td>
+                        <td>Complete control - truly unique, differentiated product</td>
+                        <td>Limited customization - core product NOT unique</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Time-to-Market</strong></td>
+                        <td>Long (6-12+ months) - R&D, testing, prototyping required</td>
+                        <td>Short (1-4 months) - product pre-developed and tested</td>
+                    </tr>
+                    <tr>
+                        <td><strong>R&D Investment</strong></td>
+                        <td>High - client bears full R&D cost and testing</td>
+                        <td>Low to none - R&D absorbed by manufacturer</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Supplier Control</strong></td>
+                        <td>Greater control - easier to switch manufacturers if needed</td>
+                        <td>High dependency - locked into ODM partner</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Initial Cost</strong></td>
+                        <td>High - R&D, prototyping, custom tooling/molds</td>
+                        <td>Low - development costs spread across multiple clients</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Ideal Use Case</strong></td>
+                        <td>Developing innovative "hero" products; building long-term brand defensibility; targeting specific unmet needs</td>
+                        <td>Rapid market testing; extending product line with standard items; competing on speed and branding</td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <div class="highlight-box">
+                <h4>⚡ Decision Framework</h4>
+                <p><strong>Choose OEM if:</strong> You're launching a flagship product, need unique differentiation, have budget for R&D, and want long-term IP protection.</p>
+                <p><strong>Choose ODM if:</strong> You need fast market entry, are testing a new category, have limited upfront budget, or are launching standard complementary products.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: 3-Phase Process -->
+    <section id="process">
+        <div class="container">
+            <h2 class="section-title">The 3-Phase Selection Methodology</h2>
+            <p class="section-subtitle">Structured process from discovery to signed contract</p>
+            
+            <div class="phases-grid">
+                <!-- Phase 1 -->
+                <div class="phase-card">
+                    <div class="phase-header" onclick="togglePhase(this)">
+                        <h3 class="phase-title">Phase I: Discovery - Building Your Longlist</h3>
+                        <span class="phase-toggle">+</span>
+                    </div>
+                    <div class="phase-content">
+                        <p><strong>Objective:</strong> Build comprehensive longlist from credible sources (10-15 candidates)</p>
+                        <p><strong>Timeline:</strong> 2-3 weeks</p>
+                        
+                        <h4 style="margin-top: 1.5rem; margin-bottom: 1rem;">Where to Find Candidates</h4>
+                        <p>Multi-channel approach prioritizing high-credibility government and industry sources over generic B2B marketplaces.</p>
+                    </div>
+                </div>
+                
+                <!-- Phase 2 -->
+                <div class="phase-card">
+                    <div class="phase-header" onclick="togglePhase(this)">
+                        <h3 class="phase-title">Phase II: Initial Vetting - Desktop Research</h3>
+                        <span class="phase-toggle">+</span>
+                    </div>
+                    <div class="phase-content">
+                        <p><strong>Objective:</strong> Efficiently narrow longlist to shortlist (3-5 candidates) via desktop verification</p>
+                        <p><strong>Timeline:</strong> 2-3 weeks</p>
+                        
+                        <h4 style="margin-top: 1.5rem; margin-bottom: 1rem;">Key Verification Tasks</h4>
+                        <ul class="styled-list">
+                            <li>Verify company registration (SSM) and operational history</li>
+                            <li><strong>Validate JAKIM Halal certification via official portal (NON-NEGOTIABLE)</strong></li>
+                            <li>Confirm GMP compliance (legal requirement)</li>
+                            <li>Check ISO 22716 certification (strong differentiator)</li>
+                            <li>Assess professional digital presence</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Phase 3 -->
+                <div class="phase-card">
+                    <div class="phase-header" onclick="togglePhase(this)">
+                        <h3 class="phase-title">Phase III: In-Depth Audit - On-Site Evaluation</h3>
+                        <span class="phase-toggle">+</span>
+                    </div>
+                    <div class="phase-content">
+                        <p><strong>Objective:</strong> Comprehensive on-site evaluation using 4-pillar framework to select final partner</p>
+                        <p><strong>Timeline:</strong> 3-4 weeks (includes reference checks)</p>
+                        
+                        <h4 style="margin-top: 1.5rem; margin-bottom: 1rem;">The 4 Audit Pillars</h4>
+                        <ul class="styled-list">
+                            <li>Pillar 1: Halal Integrity & Compliance (35% weight)</li>
+                            <li>Pillar 2: Technical & R&D Capabilities (30% weight)</li>
+                            <li>Pillar 3: Supply Chain & Operations (20% weight)</li>
+                            <li>Pillar 4: Commercial & Relational (15% weight)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="timeline-note">
+                <h4>⏱️ Total Selection Timeline</h4>
+                <p><strong>2-4 months</strong> from initial discovery to signed manufacturing contract</p>
+                <ul style="margin-top: 1rem; padding-left: 1.5rem;">
+                    <li>Discovery: 2-3 weeks</li>
+                    <li>Initial Vetting: 2-3 weeks</li>
+                    <li>In-Depth Audits: 3-4 weeks</li>
+                    <li>Negotiation & Contract: 2-4 weeks</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Discovery Sources -->
+    <section id="discovery">
+        <div class="container">
+            <h2 class="section-title">Phase I: Discovery Sources</h2>
+            <p class="section-subtitle">Where to find credible, JAKIM-certified manufacturing candidates</p>
+            
+            <div class="resource-grid">
+                <div class="resource-card">
+                    <h4>🏛️ Government Sources</h4>
+                    <ul class="styled-list">
+                        <li><strong>Halal Development Corporation (HDC)</strong> - Official custodian</li>
+                        <li><strong>Halal Integrated Platform (HIP)</strong> - Digital networking (hip.hdcglobal.com)</li>
+                        <li><strong>MATRADE</strong> - Trade development directory</li>
+                    </ul>
+                </div>
+                
+                <div class="resource-card">
+                    <h4>🤝 Industry Associations</h4>
+                    <ul class="styled-list">
+                        <li><strong>FMM-MCTIG</strong> - Malaysian Cosmetics & Toiletries Group</li>
+                        <li><strong>CTFA Malaysia</strong> - Cosmetic, Toiletry & Fragrance Association</li>
+                    </ul>
+                </div>
+                
+                <div class="resource-card">
+                    <h4>🎪 Trade Exhibitions</h4>
+                    <ul class="styled-list">
+                        <li><strong>beautyexpo & Cosmobeauté</strong> - Largest beauty trade shows</li>
+                        <li><strong>International Beauty Expo (IBE)</strong> - OEM/ODM categories</li>
+                    </ul>
+                </div>
+                
+                <div class="resource-card">
+                    <h4>💻 B2B Marketplaces</h4>
+                    <p style="font-size: 0.9rem; color: var(--text-medium); margin-bottom: 0.8rem;"><em>Use with caution - verify all claims</em></p>
+                    <ul class="styled-list">
+                        <li>Accio.com</li>
+                        <li>MYSBusiness.com</li>
+                        <li>BusinessWorld.com.my</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="highlight-box">
+                <h4>✅ Best Practice</h4>
+                <p>Prioritize high-credibility government and association sources. Use B2B marketplaces for supplementary discovery only, and always independently verify JAKIM certification through official channels.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Initial Vetting -->
+    <section id="vetting">
+        <div class="container">
+            <h2 class="section-title">Phase II: Initial Vetting Checklist</h2>
+            <p class="section-subtitle">Desktop verification to narrow longlist to shortlist (10-15 → 3-5 candidates)</p>
+            
+            <table class="checklist-table">
+                <thead>
+                    <tr>
+                        <th>Vetting Item</th>
+                        <th>Verification Source</th>
+                        <th>Critical Notes</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Company Registration (SSM)</strong></td>
+                        <td>MYSBusiness.com or similar</td>
+                        <td>Note registration number and date</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Years in Operation</strong></td>
+                        <td>Company website, B2B directories</td>
+                        <td>5+ years preferred for stability</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Professional Digital Presence</strong></td>
+                        <td>Website, LinkedIn</td>
+                        <td>Must clearly state OEM/ODM services</td>
+                    </tr>
+                    <tr>
+                        <td><strong>🚨 JAKIM Halal Status</strong></td>
+                        <td><strong>Official JAKIM Portal (www.halal.gov.my)</strong></td>
+                        <td><strong>NON-NEGOTIABLE. Not on portal = DISQUALIFIED</strong></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Certificate Validity</strong></td>
+                        <td>JAKIM Portal / "Verify Halal" app</td>
+                        <td>Check 10-digit reference number and expiry</td>
+                    </tr>
+                    <tr>
+                        <td><strong>GMP Compliance</strong></td>
+                        <td>Certificate copy / NPRA registration</td>
+                        <td>Mandatory legal requirement in Malaysia</td>
+                    </tr>
+                    <tr>
+                        <td><strong>ISO 22716 Certified</strong></td>
+                        <td>Certificate copy / website</td>
+                        <td>International standard - strong differentiator</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Personal Care Specialization</strong></td>
+                        <td>Website, product portfolio</td>
+                        <td>Avoid generalists - look for specialization</td>
+                    </tr>
+                    <tr>
+                        <td><strong>No Major Negative Reviews</strong></td>
+                        <td>Google search, B2B directories</td>
+                        <td>Note any quality or service complaints</td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <div class="content-card">
+                <h3>Critical Verification: JAKIM Halal Certification</h3>
+                <p><strong>Official JAKIM Halal Portal:</strong> <a href="http://www.halal.gov.my" target="_blank" rel="noopener noreferrer">www.halal.gov.my</a></p>
+                <p><strong>"Verify Halal" Mobile App:</strong> Available on iOS and Android for quick barcode/QR scanning</p>
+                <p><strong>Malaysia Halal Logo:</strong> Contains unique 10-digit file reference number for cross-referencing</p>
+                
+                <div class="highlight-box" style="margin-top: 1rem;">
+                    <h4>⚠️ Absolute Disqualifier</h4>
+                    <p>Any candidate that cannot be verified in the official JAKIM portal must be IMMEDIATELY removed from consideration, regardless of any certificates or claims they present. There is no exception to this rule.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Audit Pillars -->
+    <section id="audit">
+        <div class="container">
+            <h2 class="section-title">Phase III: The 4 Audit Pillars</h2>
+            <p class="section-subtitle">Comprehensive on-site evaluation framework with detailed questionnaires</p>
+            
+            <!-- Pillar 1 -->
+            <div class="pillar-card">
+                <div class="pillar-header" onclick="togglePhase(this)">
+                    <div>
+                        <h3 class="pillar-title">Pillar 1: Halal Integrity & Compliance</h3>
+                        <span class="pillar-weight">Weight: 35%</span>
+                    </div>
+                    <span class="phase-toggle">+</span>
+                </div>
+                <div class="phase-content">
+                    <p><strong>Purpose:</strong> Assess depth of Halal commitment beyond certification paperwork</p>
+                    
+                    <h4 style="margin-top: 1.5rem; margin-bottom: 1rem;">Key Audit Questions</h4>
+                    
+                    <div class="content-card">
+                        <h3>Halal Assurance System (HAS)</h3>
+                        <p><strong>Question:</strong> "Can you provide a copy of your Halal Assurance System (HAS) manual or Internal Halal Control System (IHCS)?"</p>
+                        <p><strong>Why it matters:</strong> Documented HAS demonstrates systematic approach. Manual should define Halal policy, Internal Halal Committee (IHC) structure, roles, and procedures for managing Halal Critical Control Points (HCCP).</p>
+                    </div>
+                    
+                    <div class="content-card">
+                        <h3>Ingredient Sourcing & Traceability</h3>
+                        <p><strong>Question:</strong> "What is your procedure for sourcing and approving raw materials? How do you verify EVERY ingredient's Halal status? Show the complete documentation trail for a recent batch."</p>
+                        <p><strong>Why it matters:</strong> Halal integrity = only as strong as weakest link. Must prove complete traceability from source to finished product with supplier Halal certificates.</p>
+                    </div>
+                    
+                    <div class="content-card">
+                        <h3>Segregation & Cross-Contamination Prevention</h3>
+                        <p><strong>Question:</strong> "If you handle any non-Halal materials, what are your specific segregation protocols? Demonstrate how you prevent cross-contamination in production, with equipment, and in warehousing."</p>
+                        <p><strong>Why it matters:</strong> Preventing najis (impurity) contact is fundamental. Must have clear systems: separate areas, dedicated equipment, or validated cleaning protocols.</p>
+                    </div>
+                    
+                    <div class="content-card">
+                        <h3>Sertu (Ritual Cleansing) Competency</h3>
+                        <p><strong>Question:</strong> "What is your SOP for performing sertu in the event of confirmed contact with najis mughallazah (pig/dog derivatives)? Who is trained to perform this?"</p>
+                        <p><strong>Why it matters:</strong> <strong>THIS IS THE EXPERTISE TEST.</strong> Sertu requires specific 7-step washing with earth-mixed water. Confident explanation reveals deep operational knowledge of Islamic jurisprudence—not just superficial compliance.</p>
+                    </div>
+                    
+                    <div class="highlight-box">
+                        <h4>🎯 Scoring Criteria (35% total weight)</h4>
+                        <ul style="padding-left: 1.5rem; margin-top: 0.8rem;">
+                            <li>Documented HAS/IHCS & Competent IHC: 10%</li>
+                            <li>Ingredient Sourcing & Traceability: 10%</li>
+                            <li>Segregation & Contamination Control: 10%</li>
+                            <li>Sertu Competency: 5%</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Pillar 2 -->
+            <div class="pillar-card">
+                <div class="pillar-header" onclick="togglePhase(this)">
+                    <div>
+                        <h3 class="pillar-title">Pillar 2: Technical & R&D Capabilities</h3>
+                        <span class="pillar-weight">Weight: 30%</span>
+                    </div>
+                    <span class="phase-toggle">+</span>
+                </div>
+                <div class="phase-content">
+                    <p><strong>Purpose:</strong> Assess ability to produce safe, effective, high-quality products consistently</p>
+                    
+                    <h4 style="margin-top: 1.5rem; margin-bottom: 1rem;">Key Audit Questions</h4>
+                    
+                    <div class="content-card">
+                        <h3>Facility & Quality Systems (ISO 22716)</h3>
+                        <p><strong>Question:</strong> "Tour your facility and explain how operations adhere to ISO 22716 principles: premises design, equipment suitability, raw material handling, production workflow, waste management, quality control."</p>
+                        <p><strong>Why it matters:</strong> Move from certificate to practice. Look for well-designed facility preventing mix-ups/contamination, appropriate equipment, clear procedures.</p>
+                    </div>
+                    
+                    <div class="content-card">
+                        <h3>R&D & Formulation Expertise (Critical for OEM)</h3>
+                        <p><strong>Question:</strong> "Introduce your R&D team—qualifications, experience in personal care? Share examples of innovative or challenging formulations you've developed."</p>
+                        <p><strong>Why it matters:</strong> For OEM partnerships, R&D team competency is paramount. Their expertise in ingredient synergy, stability, preservation, and regulatory compliance directly impacts product success.</p>
+                    </div>
+                    
+                    <div class="content-card">
+                        <h3>Quality Control (QC) Procedures</h3>
+                        <p><strong>Question:</strong> "Describe QC testing for incoming materials, in-process checks, and final release. What tests do you conduct (microbiological, viscosity, pH, stability)? What are acceptance criteria?"</p>
+                        <p><strong>Why it matters:</strong> Robust QC ensures safety and batch-to-batch consistency. Must have dedicated QC lab with clear testing protocols and documentation.</p>
+                    </div>
+                    
+                    <div class="content-card">
+                        <h3>Production Capacity & Scalability</h3>
+                        <p><strong>Question:</strong> "What's your current capacity for our product format? Typical lead times? How would you accommodate 50% volume increase?"</p>
+                        <p><strong>Why it matters:</strong> Partner must meet current demand and scale with brand growth. Lack of capacity = stockouts and lost sales.</p>
+                    </div>
+                    
+                    <div class="highlight-box">
+                        <h4>🎯 Scoring Criteria (30% total weight)</h4>
+                        <ul style="padding-left: 1.5rem; margin-top: 0.8rem;">
+                            <li>ISO 22716 Adherence in Practice: 10%</li>
+                            <li>R&D Team Expertise (for OEM): 10%</li>
+                            <li>QC Lab & Procedures: 10%</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Pillar 3 -->
+            <div class="pillar-card">
+                <div class="pillar-header" onclick="togglePhase(this)">
+                    <div>
+                        <h3 class="pillar-title">Pillar 3: Supply Chain & Operations</h3>
+                        <span class="pillar-weight">Weight: 20%</span>
+                    </div>
+                    <span class="phase-toggle">+</span>
+                </div>
+                <div class="phase-content">
+                    <p><strong>Purpose:</strong> Evaluate supply chain management effectiveness and resilience</p>
+                    
+                    <h4 style="margin-top: 1.5rem; margin-bottom: 1rem;">Key Audit Questions</h4>
+                    
+                    <div class="content-card">
+                        <h3>Sourcing Network & Risk Mitigation</h3>
+                        <p><strong>Question:</strong> "Who are key suppliers for critical materials? What's your strategy for supplier diversification to mitigate shortage/quality risks?"</p>
+                        <p><strong>Why it matters:</strong> Over-reliance on single source creates vulnerability. Well-managed manufacturers have primary and secondary suppliers for critical components.</p>
+                    </div>
+                    
+                    <div class="content-card">
+                        <h3>Warehousing & Inventory Management</h3>
+                        <p><strong>Question:</strong> "Show warehousing facilities. How do you ensure proper storage conditions (temperature/humidity) and segregation between Halal/non-Halal materials and different batches?"</p>
+                        <p><strong>Why it matters:</strong> Improper storage compromises ingredient efficacy, product stability, and Halal integrity. Warehouse should be clean, organized, with clear FIFO system and environmental controls.</p>
+                    </div>
+                    
+                    <div class="highlight-box">
+                        <h4>🎯 Scoring Criteria (20% total weight)</h4>
+                        <ul style="padding-left: 1.5rem; margin-top: 0.8rem;">
+                            <li>Capacity & Scalability Plan: 10%</li>
+                            <li>Supply Chain Resilience & Warehousing: 10%</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Pillar 4 -->
+            <div class="pillar-card">
+                <div class="pillar-header" onclick="togglePhase(this)">
+                    <div>
+                        <h3 class="pillar-title">Pillar 4: Commercial & Relational</h3>
+                        <span class="pillar-weight">Weight: 15%</span>
+                    </div>
+                    <span class="phase-toggle">+</span>
+                </div>
+                <div class="phase-content">
+                    <p><strong>Purpose:</strong> Assess commercial terms and partnership viability</p>
+                    
+                    <h4 style="margin-top: 1.5rem; margin-bottom: 1rem;">Key Audit Questions</h4>
+                    
+                    <div class="content-card">
+                        <h3>Pricing & Commercial Terms</h3>
+                        <p><strong>Question:</strong> "Provide detailed cost breakdown: unit price, tooling costs, R&D charges, separate fees. What are MOQs and payment terms?"</p>
+                        <p><strong>Why it matters:</strong> Full pricing transparency avoids unexpected costs. MOQs must align with sales forecasts and cash flow capabilities.</p>
+                    </div>
+                    
+                    <div class="content-card">
+                        <h3>Contractual Frameworks & IP Protection</h3>
+                        <p><strong>Question:</strong> "Review your standard manufacturing agreement template. How does it address confidentiality, quality specs, liability, and—for OEM—IP ownership?"</p>
+                        <p><strong>Why it matters:</strong> <strong>CRITICAL FOR OEM:</strong> Contract must state unequivocally that client owns formulation IP. Vague clauses are major red flag and grounds for disqualification.</p>
+                    </div>
+                    
+                    <div class="content-card">
+                        <h3>Client Communication & References</h3>
+                        <p><strong>Question:</strong> "Who is our primary contact for operations and strategic discussions? Provide 2-3 references from current personal care clients (preferably non-competitors)."</p>
+                        <p><strong>Why it matters:</strong> Clear communication channels vital for smooth partnership. References provide unfiltered insights into reliability, responsiveness, and problem-solving.</p>
+                    </div>
+                    
+                    <div class="highlight-box">
+                        <h4>🎯 Scoring Criteria (15% total weight)</h4>
+                        <ul style="padding-left: 1.5rem; margin-top: 0.8rem;">
+                            <li>Transparent Pricing & MOQs: 5%</li>
+                            <li>Contract Terms (especially IP): 5%</li>
+                            <li>References & Communication: 5%</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 7: Differentiators -->
+    <section id="differentiators">
+        <div class="container">
+            <h2 class="section-title">Critical Success Factors</h2>
+            <p class="section-subtitle">What separates excellent partners from merely compliant ones</p>
+            
+            <div class="challenge-grid">
+                <div class="challenge-card">
+                    <h4>🎓 Deep Halal Expertise</h4>
+                    <ul style="padding-left: 1.2rem; font-size: 0.95rem;">
+                        <li>Can confidently explain sertu 7-step procedure including earth-mixed water</li>
+                        <li>Has documented, living HAS system (not just audit paperwork)</li>
+                        <li>IHC meets regularly with recorded minutes</li>
+                    </ul>
+                </div>
+                
+                <div class="challenge-card">
+                    <h4>🔬 Technical Excellence</h4>
+                    <ul style="padding-left: 1.2rem; font-size: 0.95rem;">
+                        <li>ISO 22716 visible in practice, not just framed certificate</li>
+                        <li>QC lab with proper equipment and trained technicians</li>
+                        <li>R&D team (OEM) with relevant formulation experience</li>
+                    </ul>
+                </div>
+                
+                <div class="challenge-card">
+                    <h4>📦 Supply Chain Maturity</h4>
+                    <ul style="padding-left: 1.2rem; font-size: 0.95rem;">
+                        <li>Supplier diversification strategy for critical materials</li>
+                        <li>Proper warehouse segregation and environmental controls</li>
+                        <li>FIFO inventory system with batch tracking</li>
+                    </ul>
+                </div>
+                
+                <div class="challenge-card">
+                    <h4>🤝 Partnership Quality</h4>
+                    <ul style="padding-left: 1.2rem; font-size: 0.95rem;">
+                        <li>Transparent ingredient traceability—documentation instantly available</li>
+                        <li>Clear production scalability plan</li>
+                        <li>Proactive communication about delays/issues</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 8: Red Flags -->
+    <section id="red-flags">
+        <div class="container">
+            <h2 class="section-title">Red Flags & Disqualifiers</h2>
+            <p class="section-subtitle">Clear criteria for immediate elimination</p>
+            
+            <div class="content-card">
+                <h3>❌ Absolute Disqualifiers</h3>
+                <ul class="styled-list warning-list">
+                    <li><strong>Cannot verify JAKIM certification in official portal</strong> - No exceptions</li>
+                    <li><strong>No GMP compliance</strong> - Illegal operation in Malaysia</li>
+                    <li><strong>Cannot produce HAS documentation or explain HCCPs</strong> - Superficial compliance</li>
+                    <li><strong>Cannot explain sertu procedure</strong> - Lacks operational Halal knowledge</li>
+                    <li><strong>Vague IP ownership terms (for OEM)</strong> - Major legal risk</li>
+                    <li><strong>Refuses to provide client references</strong> - Hiding poor performance</li>
+                </ul>
+            </div>
+            
+            <div class="content-card">
+                <h3>⚠️ Major Warning Signs</h3>
+                <ul class="styled-list warning-list">
+                    <li>Poor ingredient traceability or missing supplier certificates</li>
+                    <li>No clear segregation protocol if handling non-Halal materials</li>
+                    <li>Warehouse disorganization or improper storage conditions</li>
+                    <li>R&D team lacks personal care experience (for OEM)</li>
+                    <li>Unrealistic promises (suspiciously fast timelines or low prices)</li>
+                    <li>Poor communication during vetting process</li>
+                    <li>Certificate nearing expiry without renewal evidence</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 9: Scorecard -->
+    <section id="scorecard">
+        <div class="container">
+            <h2 class="section-title">The Partner Scorecard</h2>
+            <p class="section-subtitle">Objective, weighted comparison of top 2-3 shortlisted candidates</p>
+            
+            <div class="content-card">
+                <h3>Scoring Framework</h3>
+                <p><strong>Rating Scale:</strong> 1-5 for each criterion (5 = excellent, 1 = poor)</p>
+                <p><strong>Method:</strong> Rate each criterion, apply weights, calculate total weighted score for each candidate</p>
+                <p><strong>Decision:</strong> Top scorer moves to contract negotiation (assuming no absolute disqualifiers)</p>
+            </div>
+            
+            <table class="scorecard-table">
+                <thead>
+                    <tr>
+                        <th>Vetting Criteria</th>
+                        <th class="weight-col">Weight</th>
+                        <th>Manufacturer A Score (1-5)</th>
+                        <th>Weighted Score A</th>
+                        <th>Manufacturer B Score (1-5)</th>
+                        <th>Weighted Score B</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td colspan="6" style="background: var(--pastel-blue); font-weight: 600;">1. HALAL INTEGRITY</td>
+                    </tr>
+                    <tr>
+                        <td style="padding-left: 1.5rem;">Documented HAS/IHCS & Competent IHC</td>
+                        <td class="weight-col">10%</td>
+                        <td>[Score]</td>
+                        <td>[Calc]</td>
+                        <td>[Score]</td>
+                        <td>[Calc]</td>
+                    </tr>
+                    <tr>
+                        <td style="padding-left: 1.5rem;">Ingredient Sourcing & Traceability</td>
+                        <td class="weight-col">10%</td>
+                        <td>[Score]</td>
+                        <td>[Calc]</td>
+                        <td>[Score]</td>
+                        <td>[Calc]</td>
+                    </tr>
+                    <tr>
+                        <td style="padding-left: 1.5rem;">Segregation & Contamination Control</td>
+                        <td class="weight-col">10%</td>
+                        <td>[Score]</td>
+                        <td>[Calc]</td>
+                        <td>[Score]</td>
+                        <td>[Calc]</td>
+                    </tr>
+                    <tr>
+                        <td style="padding-left: 1.5rem;">Sertu Competency</td>
+                        <td class="weight-col">5%</td>
+                        <td>[Score]</td>
+                        <td>[Calc]</td>
+                        <td>[Score]</td>
+                        <td>[Calc]</td>
+                    </tr>
+                    <tr>
+                        <td colspan="6" style="background: var(--pastel-purple); font-weight: 600;">2. TECHNICAL & QUALITY</td>
+                    </tr>
+                    <tr>
+                        <td style="padding-left: 1.5rem;">ISO 22716 Adherence in Practice</td>
+                        <td class="weight-col">10%</td>
+                        <td>[Score]</td>
+                        <td>[Calc]</td>
+                        <td>[Score]</td>
+                        <td>[Calc]</td>
+                    </tr>
+                    <tr>
+                        <td style="padding-left: 1.5rem;">R&D Team Expertise (for OEM)</td>
+                        <td class="weight-col">10%</td>
+                        <td>[Score]</td>
+                        <td>[Calc]</td>
+                        <td>[Score]</td>
+                        <td>[Calc]</td>
+                    </tr>
+                    <tr>
+                        <td style="padding-left: 1.5rem;">QC Lab & Procedures</td>
+                        <td class="weight-col">10%</td>
+                        <td>[Score]</td>
+                        <td>[Calc]</td>
+                        <td>[Score]</td>
+                        <td>[Calc]</td>
+                    </tr>
+                    <tr>
+                        <td colspan="6" style="background: var(--pastel-green); font-weight: 600;">3. SUPPLY CHAIN</td>
+                    </tr>
+                    <tr>
+                        <td style="padding-left: 1.5rem;">Capacity & Scalability Plan</td>
+                        <td class="weight-col">10%</td>
+                        <td>[Score]</td>
+                        <td>[Calc]</td>
+                        <td>[Score]</td>
+                        <td>[Calc]</td>
+                    </tr>
+                    <tr>
+                        <td style="padding-left: 1.5rem;">Supply Chain Resilience</td>
+                        <td class="weight-col">10%</td>
+                        <td>[Score]</td>
+                        <td>[Calc]</td>
+                        <td>[Score]</td>
+                        <td>[Calc]</td>
+                    </tr>
+                    <tr>
+                        <td colspan="6" style="background: var(--pastel-coral); font-weight: 600;">4. COMMERCIAL</td>
+                    </tr>
+                    <tr>
+                        <td style="padding-left: 1.5rem;">Transparent Pricing & MOQs</td>
+                        <td class="weight-col">5%</td>
+                        <td>[Score]</td>
+                        <td>[Calc]</td>
+                        <td>[Score]</td>
+                        <td>[Calc]</td>
+                    </tr>
+                    <tr>
+                        <td style="padding-left: 1.5rem;">Contract Terms (esp. IP)</td>
+                        <td class="weight-col">5%</td>
+                        <td>[Score]</td>
+                        <td>[Calc]</td>
+                        <td>[Score]</td>
+                        <td>[Calc]</td>
+                    </tr>
+                    <tr>
+                        <td style="padding-left: 1.5rem;">References & Communication</td>
+                        <td class="weight-col">5%</td>
+                        <td>[Score]</td>
+                        <td>[Calc]</td>
+                        <td>[Score]</td>
+                        <td>[Calc]</td>
+                    </tr>
+                    <tr class="total-row">
+                        <td><strong>TOTAL</strong></td>
+                        <td class="weight-col"><strong>100%</strong></td>
+                        <td colspan="2"><strong>[Sum of Weighted Scores]</strong></td>
+                        <td colspan="2"><strong>[Sum of Weighted Scores]</strong></td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <div class="highlight-box">
+                <h4>📊 Using the Scorecard</h4>
+                <p><strong>Step 1:</strong> Complete on-site audits for top 2-3 shortlist candidates</p>
+                <p><strong>Step 2:</strong> Rate each criterion 1-5 based on audit findings</p>
+                <p><strong>Step 3:</strong> Calculate weighted scores (Score × Weight%)</p>
+                <p><strong>Step 4:</strong> Sum all weighted scores for total</p>
+                <p><strong>Step 5:</strong> Select highest-scoring candidate (assuming no disqualifiers)</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 10: Risk Assessment -->
+    <section id="risk">
+        <div class="container">
+            <h2 class="section-title">Final Risk Assessment</h2>
+            <p class="section-subtitle">Identify and mitigate weaknesses before contract signing</p>
+            
+            <div class="content-card">
+                <h3>Risk Mitigation Process</h3>
+                <p>Based on the scorecard, identify any areas where the top candidate scored below 4/5. These represent potential vulnerabilities that require mitigation strategies before finalizing the partnership.</p>
+            </div>
+            
+            <table class="comparison-table">
+                <thead>
+                    <tr>
+                        <th>Identified Risk</th>
+                        <th>Mitigation Strategy</th>
+                        <th>Contractual Protection</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Single supplier for key ingredient</td>
+                        <td>Require backup supplier qualification within 90 days</td>
+                        <td>Include supplier diversification clause in contract</td>
+                    </tr>
+                    <tr>
+                        <td>Higher MOQ than desired</td>
+                        <td>Negotiate phase-in schedule or shared production runs</td>
+                        <td>Document MOQ reduction timeline in agreement</td>
+                    </tr>
+                    <tr>
+                        <td>Limited R&D portfolio evidence</td>
+                        <td>Request additional formulation examples; conduct technical interview</td>
+                        <td>Include milestone-based R&D deliverables</td>
+                    </tr>
+                    <tr>
+                        <td>Certificate expiring in 6 months</td>
+                        <td>Request renewal application evidence; set renewal deadline</td>
+                        <td>Mandatory certification maintenance clause with penalties</td>
+                    </tr>
+                    <tr>
+                        <td>Moderate capacity constraints</td>
+                        <td>Define expansion plan; establish production priority system</td>
+                        <td>Minimum monthly capacity commitment in contract</td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <div class="highlight-box">
+                <h4>✅ Best Practice</h4>
+                <p>Document all mitigation commitments in the manufacturing agreement. Schedule follow-up verification at 30, 60, and 90 days post-contract to ensure mitigation strategies are being implemented.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 11: Contract -->
+    <section id="contract">
+        <div class="container">
+            <h2 class="section-title">Contract Negotiation Essentials</h2>
+            <p class="section-subtitle">Protect your brand through robust legal agreements</p>
+            
+            <div class="content-card">
+                <h3>🔒 For OEM Partnerships (Critical IP Protection)</h3>
+                <ul class="styled-list">
+                    <li><strong>IP Ownership Clause:</strong> "Client owns ALL rights to formulation IP" - Unequivocal language, no ambiguity</li>
+                    <li><strong>Non-Compete:</strong> Manufacturer cannot sell or license the formula to third parties</li>
+                    <li><strong>Confidentiality:</strong> All formulation details and technical documentation are confidential</li>
+                    <li><strong>Formula Custody:</strong> Define how formula documentation is stored and who has access</li>
+                </ul>
+            </div>
+            
+            <div class="content-card">
+                <h3>✅ For All Partnerships (Universal Requirements)</h3>
+                <ul class="styled-list">
+                    <li><strong>Quality Specifications:</strong> Reference detailed Quality Agreement with product specs, testing methods, acceptance criteria</li>
+                    <li><strong>Testing & Release:</strong> Define QC testing protocols and batch release procedures</li>
+                    <li><strong>Liability & Indemnification:</strong> Clear terms for product recalls, quality failures, or Halal compliance breaches</li>
+                    <li><strong>Audit Rights:</strong> Brand can conduct quality and Halal compliance audits with reasonable notice</li>
+                    <li><strong>Certification Maintenance:</strong> Manufacturer obligated to maintain JAKIM, GMP, ISO certifications at their expense</li>
+                    <li><strong>Change Notification:</strong> Mandatory notification protocol for formula, process, or supplier changes</li>
+                    <li><strong>Termination & Transition:</strong> Clear termination clauses and transition assistance for supplier changes</li>
+                    <li><strong>Dispute Resolution:</strong> Agreed arbitration or mediation process</li>
+                </ul>
+            </div>
+            
+            <div class="highlight-box">
+                <h4>⚠️ Red Flag Contract Terms</h4>
+                <p><strong>Walk away if you see:</strong></p>
+                <ul style="padding-left: 1.5rem; margin-top: 0.8rem;">
+                    <li>Vague IP ownership language (for OEM)</li>
+                    <li>"Shared ownership" of formulation</li>
+                    <li>Manufacturer reserves right to use formula for "similar" products</li>
+                    <li>No audit rights for brand</li>
+                    <li>Certification maintenance is "client's responsibility"</li>
+                    <li>Excessive limitation of liability clauses</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 12: Next Steps -->
+    <section id="next-steps">
+        <div class="container">
+            <h2 class="section-title">Your Action Plan</h2>
+            <p class="section-subtitle">Practical implementation roadmap</p>
+            
+            <div class="action-grid">
+                <div class="action-card">
+                    <h4>📅 Immediate (Week 1-2)</h4>
+                    <ol>
+                        <li>Make OEM vs ODM decision for each product line</li>
+                        <li>Access JAKIM official portal and download "Verify Halal" app</li>
+                        <li>Compile longlist from HDC, MATRADE, FMM-MCTIG, CTFA sources</li>
+                        <li>Check upcoming trade show schedules (beautyexpo, IBE)</li>
+                    </ol>
+                </div>
+                
+                <div class="action-card">
+                    <h4>📅 Month 1</h4>
+                    <ol>
+                        <li>Complete desktop vetting checklist for all longlist candidates</li>
+                        <li>Verify JAKIM certification via official portal for each</li>
+                        <li>Check GMP and ISO 22716 status</li>
+                        <li>Narrow to 3-5 shortlist based on initial vetting</li>
+                        <li>Prepare detailed audit questionnaires (4 pillars)</li>
+                    </ol>
+                </div>
+                
+                <div class="action-card">
+                    <h4>📅 Month 2</h4>
+                    <ol>
+                        <li>Schedule facility audits with shortlist candidates</li>
+                        <li>Conduct comprehensive on-site evaluations</li>
+                        <li>Request and check client references</li>
+                        <li>Document all findings systematically</li>
+                        <li>Complete partner scorecards</li>
+                    </ol>
+                </div>
+                
+                <div class="action-card">
+                    <h4>📅 Month 3-4</h4>
+                    <ol>
+                        <li>Compare scorecards and select top candidate</li>
+                        <li>Conduct final risk assessment</li>
+                        <li>Define mitigation strategies for identified risks</li>
+                        <li>Begin contract negotiation (focus on IP for OEM)</li>
+                        <li>Finalize manufacturing agreement</li>
+                        <li>Begin production onboarding and setup</li>
+                    </ol>
+                </div>
+            </div>
+            
+            <div class="timeline-note">
+                <h4>⏱️ Expected Timeline</h4>
+                <p><strong>Total: 2-4 months from discovery to signed contract</strong></p>
+                <ul style="padding-left: 1.5rem; margin-top: 0.8rem;">
+                    <li>Discovery & Longlist Building: 2-3 weeks</li>
+                    <li>Initial Desktop Vetting: 2-3 weeks</li>
+                    <li>On-Site Audits & References: 3-4 weeks</li>
+                    <li>Scorecard Analysis & Selection: 1 week</li>
+                    <li>Contract Negotiation & Finalization: 2-4 weeks</li>
+                </ul>
+            </div>
+            
+            <div style="text-align: center; margin-top: 3rem;">
+                <a href="https://docs.google.com/document/d/1wfc1TXlrWHxl_1Zs3HbCNh0T28aGnL-XnHzetVt2smU/edit?usp=sharing" target="_blank" rel="noopener noreferrer" class="cta-button">📄 Access Complete Selection Guide</a>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Toggle collapsible sections
+        function togglePhase(header) {
+            const content = header.nextElementSibling;
+            const toggle = header.querySelector('.phase-toggle');
+            
+            if (content.classList.contains('active')) {
+                content.classList.remove('active');
+                toggle.textContent = '+';
+            } else {
+                content.classList.add('active');
+                toggle.textContent = '−';
+            }
+        }
+        
+        // Smooth scroll for navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const navHeight = document.getElementById('navbar').offsetHeight;
+                    const targetPosition = target.offsetTop - navHeight - 20;
+                    window.scrollTo({
+                        top: targetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
